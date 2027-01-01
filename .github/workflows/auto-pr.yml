@@ -1,4 +1,4 @@
-name: Open PR and auto merge
+name: Open PR after regression
 
 on:
   workflow_run:
@@ -21,7 +21,6 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       BRANCH: ${{ github.event.workflow_run.head_branch }}
-      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
       TEST_RESULT: ${{ github.event.workflow_run.conclusion }}
 
     steps:
@@ -53,11 +52,4 @@ jobs:
           echo "Pull request: $PR_NUMBER"
           echo "Regression result: $TEST_RESULT"
 
-          if [ "$TEST_RESULT" = "success" ]; then
-            gh pr merge "$PR_NUMBER" \
-              --auto \
-              --squash \
-              --match-head-commit "$HEAD_SHA"
-          else
-            echo "Regression failed. Pull request will not be merged."
-          fi
+          echo "Pull request remains open for a human reviewer and manual merge."
