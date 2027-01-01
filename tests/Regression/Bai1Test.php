@@ -16,11 +16,18 @@ use Tests\Support\Stubs\CourseResultProviderStub;
 
 class Bai1Test extends TestCase
 {
+    private const EVIDENCE_DIR = __DIR__ . '/../../evidence/bai1';
     private const LOG = __DIR__ . '/../../evidence/bai1/ket_qua_bai1.csv';
 
     public static function setUpBeforeClass(): void
     {
-        file_put_contents(self::LOG, "\xEF\xBB\xBFTC ID,Kết quả thực tế,Trạng thái\n");
+        if (!is_dir(self::EVIDENCE_DIR) && !mkdir(self::EVIDENCE_DIR, 0777, true) && !is_dir(self::EVIDENCE_DIR)) {
+            throw new \RuntimeException('Could not create the Bài 1 evidence directory.');
+        }
+
+        if (file_put_contents(self::LOG, "\xEF\xBB\xBFTC ID,Kết quả thực tế,Trạng thái\n") === false) {
+            throw new \RuntimeException('Could not initialize the Bài 1 CSV evidence file.');
+        }
     }
 
     private function kiemTra(mixed $expected, callable $call): void
@@ -31,13 +38,57 @@ class Bai1Test extends TestCase
             $actual = (new \ReflectionClass($e))->getShortName();
         }
 
+        $testId = $this->dataName();
+        if (!preg_match('/^TC-[A-Z]+-\d+$/', $testId)) {
+            throw new \RuntimeException('Invalid Bài 1 testcase ID for evidence: ' . $testId);
+        }
+
+        $status = $expected === $actual ? 'PASS' : 'FAIL';
+        $actualJson = json_encode($actual, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $actualEvidenceJson = json_encode($actual, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+        $expectedJson = json_encode($expected, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+        if ($actualJson === false || $actualEvidenceJson === false || $expectedJson === false) {
+            throw new \RuntimeException('Could not encode Bài 1 testcase results as JSON.');
+        }
+
         $f = fopen(self::LOG, 'a');
-        fputcsv($f, [
-            $this->dataName(),
-            json_encode($actual, JSON_UNESCAPED_UNICODE),
-            $expected === $actual ? 'PASS' : 'FAIL',
-        ], ',', '"', '');
+        if ($f === false) {
+            throw new \RuntimeException('Could not open the Bài 1 CSV evidence file.');
+        }
+        $csvResult = fputcsv($f, [$testId, $actualJson, $status], ',', '"', '');
         fclose($f);
+        if ($csvResult === false) {
+            throw new \RuntimeException('Could not append to the Bài 1 CSV evidence file.');
+        }
+
+        $evidencePath = self::EVIDENCE_DIR . '/' . $testId . '_' . $status . '.txt';
+        $stalePath = self::EVIDENCE_DIR . '/' . $testId . '_' . ($status === 'PASS' ? 'FAIL' : 'PASS') . '.txt';
+        if (is_file($stalePath) && !unlink($stalePath)) {
+            throw new \RuntimeException('Could not remove stale evidence for ' . $testId . '.');
+        }
+
+        $evidenceLines = [
+            'Test case: ' . $testId,
+            'Status: ' . $status,
+            'Run at: ' . date(DATE_ATOM),
+            'Runner: PHPUnit (PHP ' . PHP_VERSION . ')',
+            'Source: tests/Regression/Bai1Test.php',
+            '',
+            'Expected:',
+            $expectedJson,
+            '',
+            'Actual:',
+            $actualEvidenceJson,
+            '',
+            'Run-level evidence: evidence/bai1/junit.xml; evidence/bai1/phpunit_log.txt; evidence/bai1/ket_qua_bai1.csv',
+        ];
+        if ($status === 'FAIL') {
+            $evidenceLines[] = 'Failure: PHPUnit assertSame assertion failed because expected and actual values differ.';
+        }
+
+        if (file_put_contents($evidencePath, implode(PHP_EOL, $evidenceLines) . PHP_EOL, LOCK_EX) === false) {
+            throw new \RuntimeException('Could not write per-test evidence for ' . $testId . '.');
+        }
 
         $this->assertSame($expected, $actual);
     }

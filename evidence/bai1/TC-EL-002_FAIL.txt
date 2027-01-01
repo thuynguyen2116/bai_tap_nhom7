@@ -1,0 +1,22 @@
+Test case: TC-EL-002
+Status: FAIL
+Run at: 2027-01-01T18:02:46+01:00
+Runner: PHPUnit (PHP 8.5.13)
+Source: tests/Regression/Bai1Test.php
+
+Expected:
+{
+    "allowed": true,
+    "code": null,
+    "total_credits": 30
+}
+
+Actual:
+{
+    "allowed": false,
+    "code": "REG_CREDIT_LIMIT",
+    "total_credits": 30
+}
+
+Run-level evidence: evidence/bai1/junit.xml; evidence/bai1/phpunit_log.txt; evidence/bai1/ket_qua_bai1.csv
+Failure: PHPUnit assertSame assertion failed because expected and actual values differ.
