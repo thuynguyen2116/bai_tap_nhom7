@@ -1,0 +1,30 @@
+﻿TC ID,Kết quả thực tế,Trạng thái,Bug ID,Bằng chứng,Người chạy,Ngày chạy
+TC-LG-001,URL hiện tại: http://127.0.0.1:8000/dashboard,PASS,,evidence/bai2/dang-nhap/TC-LG-001_PASS.png,Nhi,01/01/2027
+TC-LG-002,URL hiện tại: http://127.0.0.1:8000/dashboard,PASS,,evidence/bai2/dang-nhap/TC-LG-002_PASS.png,Nhi,01/01/2027
+TC-LG-003,URL: http://127.0.0.1:8000/login | Thông báo: 'Vui lòng nhập thông tin username',PASS,,evidence/bai2/dang-nhap/TC-LG-003_PASS.png,Nhi,01/01/2027
+TC-LG-004,URL: http://127.0.0.1:8000/login | Thông báo: 'Vui lòng nhập thông tin password',PASS,,evidence/bai2/dang-nhap/TC-LG-004_PASS.png,Nhi,01/01/2027
+TC-LG-005,"URL: http://127.0.0.1:8000/login | Thông báo hiển thị: 'Vui lòng nhập thông tin username' (có lỗi username=True, có lỗi password=False)",FAIL,BUG-LG-001,evidence/bai2/dang-nhap/TC-LG-005_FAIL.png,Nhi,01/01/2027
+TC-LG-006,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-006_PASS.png,Nhi,01/01/2027
+TC-LG-007,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-007_PASS.png,Nhi,01/01/2027
+TC-LG-008,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-008_PASS.png,Nhi,01/01/2027
+TC-LG-009,URL: http://127.0.0.1:8000/login | Thông báo: 'Username có nhiều nhất 50 ký tự',PASS,,evidence/bai2/dang-nhap/TC-LG-009_PASS.png,Nhi,01/01/2027
+TC-LG-010,Email 51 ký tự | URL: http://127.0.0.1:8000/login | Thông báo: 'Username có nhiều nhất 50 ký tự',PASS,,evidence/bai2/dang-nhap/TC-LG-010_PASS.png,Nhi,01/01/2027
+TC-LG-011,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-011_PASS.png,Nhi,01/01/2027
+TC-LG-012,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-012_PASS.png,Nhi,01/01/2027
+TC-LG-013,URL: http://127.0.0.1:8000/login | Thông báo: 'Password có nhiều nhất 50 ký tự',PASS,,evidence/bai2/dang-nhap/TC-LG-013_PASS.png,Nhi,01/01/2027
+TC-LG-014,Đổi mật khẩu sv006 50 ký tự (OK) -> URL: http://127.0.0.1:8000/dashboard,PASS,,evidence/bai2/dang-nhap/TC-LG-014_PASS.png,Nhi,01/01/2027
+TC-LG-015,Đổi mật khẩu sv006 60 ký tự -> URL: http://127.0.0.1:8000/login | Thông báo: 'Password có nhiều nhất 50 ký tự',PASS,,evidence/bai2/dang-nhap/TC-LG-015_PASS.png,Nhi,01/01/2027
+TC-LG-016,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-016_PASS.png,Nhi,01/01/2027
+TC-LG-017,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-017_PASS.png,Nhi,01/01/2027
+TC-LG-018,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-018_PASS.png,Nhi,01/01/2027
+TC-LG-019,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-019_PASS.png,Nhi,01/01/2027
+TC-LG-020,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.',PASS,,evidence/bai2/dang-nhap/TC-LG-020_PASS.png,Nhi,01/01/2027
+TC-LG-021,URL: http://127.0.0.1:8000/login | Thông báo: 'Thông tin đăng nhập không hợp lệ.' | Lỗi 500=False,PASS,,evidence/bai2/dang-nhap/TC-LG-021_PASS.png,Nhi,01/01/2027
+TC-LG-022,Đủ 4 phần tử giao diện; ô password type='password',PASS,,evidence/bai2/dang-nhap/TC-LG-022_PASS.png,Nhi,01/01/2027
+TC-LG-023,Nhấn Enter -> URL: http://127.0.0.1:8000/dashboard,PASS,,evidence/bai2/dang-nhap/TC-LG-023_PASS.png,Nhi,01/01/2027
+TC-LG-024,"URL chứa pass=False, HTML chứa pass=False, ô input value=''",PASS,,evidence/bai2/dang-nhap/TC-LG-024_PASS.png,Nhi,01/01/2027
+TC-LG-025,"URL: http://127.0.0.1:8000/dashboard | URL chứa pass=False, HTML chứa pass=False",PASS,,evidence/bai2/dang-nhap/TC-LG-025_PASS.png,Nhi,01/01/2027
+TC-LG-026,Số cookie ghi nhớ=1 | Sau khi mở lại trình duyệt vào /dashboard -> URL: http://127.0.0.1:8000/dashboard,PASS,,evidence/bai2/dang-nhap/TC-LG-026_PASS.png,Nhi,01/01/2027
+TC-LG-027,Số cookie ghi nhớ=0 | Mở lại /dashboard -> bị chuyển về URL: http://127.0.0.1:8000/login,PASS,,evidence/bai2/dang-nhap/TC-LG-027_PASS.png,Nhi,01/01/2027
+TC-LG-028,Đăng xuất=True | Cookie ghi nhớ còn lại=0 | Mở lại /dashboard -> URL: http://127.0.0.1:8000/login,PASS,,evidence/bai2/dang-nhap/TC-LG-028_PASS.png,Nhi,01/01/2027
+TC-LG-029,"Sau khi xóa hết cookie, mở /dashboard -> URL: http://127.0.0.1:8000/login",PASS,,evidence/bai2/dang-nhap/TC-LG-029_PASS.png,Nhi,01/01/2027

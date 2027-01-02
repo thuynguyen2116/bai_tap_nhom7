@@ -1,0 +1,74 @@
+﻿TC ID,Kết quả thực tế,Trạng thái,Bug ID,Bằng chứng,Người chạy,Ngày chạy
+TC-CF-001,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-001_PASS.png,Nhi,02/01/2027
+TC-CF-002,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-002_PASS.png,Nhi,02/01/2027
+TC-CF-003,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-003_PASS.png,Nhi,02/01/2027
+TC-CF-004,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-004_PASS.png,Nhi,02/01/2027
+TC-CF-005,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-005_PASS.png,Nhi,02/01/2027
+TC-CF-006,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-006_PASS.png,Nhi,02/01/2027
+TC-CF-007,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-007_PASS.png,Nhi,02/01/2027
+TC-CF-008,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-008_PASS.png,Nhi,02/01/2027
+TC-CF-009,"field_code='CERT_TYPE_REQUIRED' (mong đợi 'CERT_TYPE_REQUIRED'), hiển thị=True, nội dung='Vui lòng chọn loại giấy xác nhận.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-009_PASS.png,Nhi,02/01/2027
+TC-CF-010,"field_code='CERT_TYPE_INVALID' (mong đợi 'CERT_TYPE_INVALID'), hiển thị=True, nội dung='Loại giấy xác nhận không hợp lệ.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-010_PASS.png,Nhi,02/01/2027
+TC-CF-011,"field_code='CERT_PURPOSE_REQUIRED' (mong đợi 'CERT_PURPOSE_REQUIRED'), hiển thị=True, nội dung='Vui lòng chọn mục đích sử dụng.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-011_PASS.png,Nhi,02/01/2027
+TC-CF-012,"field_code='CERT_PURPOSE_INVALID' (mong đợi 'CERT_PURPOSE_INVALID'), hiển thị=True, nội dung='Mục đích sử dụng không hợp lệ.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-012_PASS.png,Nhi,02/01/2027
+TC-CF-013,"field_code='CERT_OTHER_PURPOSE_REQUIRED' (mong đợi 'CERT_OTHER_PURPOSE_REQUIRED'), hiển thị=True, nội dung='Vui lòng nhập nội dung mục đích khác.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-013_PASS.png,Nhi,02/01/2027
+TC-CF-014,"field_code='CERT_OTHER_PURPOSE_REQUIRED' (mong đợi 'CERT_OTHER_PURPOSE_REQUIRED'), hiển thị=True, nội dung='Vui lòng nhập nội dung mục đích khác.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-014_PASS.png,Nhi,02/01/2027
+TC-CF-015,"field_code='CERT_OTHER_PURPOSE_LENGTH' (mong đợi 'CERT_OTHER_PURPOSE_LENGTH'), hiển thị=True, nội dung='Nội dung mục đích khác phải có từ 10 đến 500 ký tự sau khi bỏ khoảng trắng hai đầu.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-015_PASS.png,Nhi,02/01/2027
+TC-CF-016,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-016_PASS.png,Nhi,02/01/2027
+TC-CF-017,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-017_PASS.png,Nhi,02/01/2027
+TC-CF-018,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-018_PASS.png,Nhi,02/01/2027
+TC-CF-019,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-019_PASS.png,Nhi,02/01/2027
+TC-CF-020,"field_code='CERT_OTHER_PURPOSE_LENGTH' (mong đợi 'CERT_OTHER_PURPOSE_LENGTH'), hiển thị=True, nội dung='Nội dung mục đích khác phải có từ 10 đến 500 ký tự sau khi bỏ khoảng trắng hai đầu.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-020_PASS.png,Nhi,02/01/2027
+TC-CF-021,"field_code='CERT_OTHER_PURPOSE_LENGTH' (mong đợi 'CERT_OTHER_PURPOSE_LENGTH'), hiển thị=True, nội dung='Nội dung mục đích khác phải có từ 10 đến 500 ký tự sau khi bỏ khoảng trắng hai đầu.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-021_PASS.png,Nhi,02/01/2027
+TC-CF-022,"code='CERT_REQUEST_CREATED', độ dài lưu trong CSDL=500, đã trim=True",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-022_PASS.png,Nhi,02/01/2027
+TC-CF-023,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-023_PASS.png,Nhi,02/01/2027
+TC-CF-024,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-024_PASS.png,Nhi,02/01/2027
+TC-CF-025,"code='CERT_REQUEST_CREATED', other_purpose CSDL=None, hiển thị='Xin việc hoặc thực tập'",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-025_PASS.png,Nhi,02/01/2027
+TC-CF-026,"field_code='CERT_QUANTITY_REQUIRED' (mong đợi 'CERT_QUANTITY_REQUIRED'), hiển thị=True, nội dung='Vui lòng nhập số lượng bản.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-026_PASS.png,Nhi,02/01/2027
+TC-CF-027,"field_code='CERT_QUANTITY_INVALID' (mong đợi 'CERT_QUANTITY_INVALID'), hiển thị=True, nội dung='Số lượng bản phải là số nguyên từ 1 đến 5.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-027_PASS.png,Nhi,02/01/2027
+TC-CF-028,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1, số lượng hiển thị='1'",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-028_PASS.png,Nhi,02/01/2027
+TC-CF-029,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1, số lượng hiển thị='2'",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-029_PASS.png,Nhi,02/01/2027
+TC-CF-030,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1, số lượng hiển thị='4'",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-030_PASS.png,Nhi,02/01/2027
+TC-CF-031,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1, số lượng hiển thị='5'",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-031_PASS.png,Nhi,02/01/2027
+TC-CF-032,"field_code='CERT_QUANTITY_INVALID' (mong đợi 'CERT_QUANTITY_INVALID'), hiển thị=True, nội dung='Số lượng bản phải là số nguyên từ 1 đến 5.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-032_PASS.png,Nhi,02/01/2027
+TC-CF-033,"field_code='CERT_QUANTITY_INVALID' (mong đợi 'CERT_QUANTITY_INVALID'), hiển thị=True, nội dung='Số lượng bản phải là số nguyên từ 1 đến 5.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-033_PASS.png,Nhi,02/01/2027
+TC-CF-034,"field_code='CERT_QUANTITY_INVALID' (mong đợi 'CERT_QUANTITY_INVALID'), hiển thị=True, nội dung='Số lượng bản phải là số nguyên từ 1 đến 5.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-034_PASS.png,Nhi,02/01/2027
+TC-CF-035,"field_code='CERT_QUANTITY_INVALID' (mong đợi 'CERT_QUANTITY_INVALID'), hiển thị=True, nội dung='Số lượng bản phải là số nguyên từ 1 đến 5.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-035_PASS.png,Nhi,02/01/2027
+TC-CF-036,"field_code='CERT_EMAIL_REQUIRED' (mong đợi 'CERT_EMAIL_REQUIRED'), hiển thị=True, nội dung='Vui lòng nhập email liên hệ.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-036_PASS.png,Nhi,02/01/2027
+TC-CF-037,"field_code='CERT_EMAIL_INVALID' (mong đợi 'CERT_EMAIL_INVALID'), hiển thị=True, nội dung='Email liên hệ không đúng định dạng.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-037_PASS.png,Nhi,02/01/2027
+TC-CF-038,"field_code='CERT_EMAIL_INVALID' (mong đợi 'CERT_EMAIL_INVALID'), hiển thị=True, nội dung='Email liên hệ không đúng định dạng.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-038_PASS.png,Nhi,02/01/2027
+TC-CF-039,"field_code='CERT_EMAIL_INVALID' (mong đợi 'CERT_EMAIL_INVALID'), hiển thị=True, nội dung='Email liên hệ không đúng định dạng.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-039_PASS.png,Nhi,02/01/2027
+TC-CF-040,"field_code='CERT_EMAIL_INVALID' (mong đợi 'CERT_EMAIL_INVALID'), hiển thị=True, nội dung='Email liên hệ không đúng định dạng.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-040_PASS.png,Nhi,02/01/2027
+TC-CF-041,"field_code='CERT_EMAIL_INVALID' (mong đợi 'CERT_EMAIL_INVALID'), hiển thị=True, nội dung='Email liên hệ không đúng định dạng.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-041_PASS.png,Nhi,02/01/2027
+TC-CF-042,"code='CERT_REQUEST_CREATED', msg='Đăng ký cấp giấy xác nhận thành công.', số dòng=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-042_PASS.png,Nhi,02/01/2027
+TC-CF-043,"field_code='CERT_DELIVERY_REQUIRED' (mong đợi 'CERT_DELIVERY_REQUIRED'), hiển thị=True, nội dung='Vui lòng chọn hình thức nhận.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-043_PASS.png,Nhi,02/01/2027
+TC-CF-044,"field_code='CERT_DELIVERY_INVALID' (mong đợi 'CERT_DELIVERY_INVALID'), hiển thị=True, nội dung='Hình thức nhận không hợp lệ.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-044_PASS.png,Nhi,02/01/2027
+TC-CF-045,"field_code='CERT_CONFIRM_REQUIRED' (mong đợi 'CERT_CONFIRM_REQUIRED'), hiển thị=True, nội dung='Vui lòng xác nhận thông tin trước khi gửi đăng ký.', bản ghi: 0->0",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-045_PASS.png,Nhi,02/01/2027
+TC-CE-001,"Lỗi hiển thị: CERT_TYPE_REQUIRED(vis=True), CERT_PURPOSE_REQUIRED(vis=True), CERT_QUANTITY_REQUIRED(vis=True), CERT_EMAIL_REQUIRED(vis=True), CERT_DELIVERY_REQUIRED(vis=True), CERT_CONFIRM_REQUIRED(vis=True) | số bản ghi=0",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-001_PASS.png,Nhi,02/01/2027
+TC-CE-002,"qty_err='CERT_QUANTITY_INVALID' | giữ lại: type=enrollment, purpose=other, other_len=20, email=sv.valid@stl.test, delivery_email=True, confirm=True",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-002_PASS.png,Nhi,02/01/2027
+TC-CE-003,"Số dòng lịch sử trước=0, sau khi gửi lỗi quantity=0 -> sau=0",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-003_PASS.png,Nhi,02/01/2027
+TC-CF-046,"Sau Nhập lại: type='', purpose='', qty='', delivery_checked=False, confirm=False",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-046_PASS.png,Nhi,02/01/2027
+TC-CF-047,"Sau gửi lỗi rồi Nhập lại: type='enrollment', purpose='student_loan', qty='6', delivery_checked=True, confirm=True",FAIL,BUG-CE-001,evidence/bai2/giay-xac-nhan/TC-CF-047_FAIL.png,Nhi,02/01/2027
+TC-CF-048,"MSSV='SV005'(readonly=True), Họ tên='Vũ Ngọc Hà'(readonly=True), type='', purpose='', delivery_checked=False",PASS,,evidence/bai2/giay-xac-nhan/TC-CF-048_PASS.png,Nhi,02/01/2027
+TC-CE-004,Chưa đăng nhập GET /certificates -> URL: http://127.0.0.1:8000/login,PASS,,evidence/bai2/giay-xac-nhan/TC-CE-004_PASS.png,Nhi,02/01/2027
+TC-CE-005,"POST trực tiếp không phiên -> HTTP 302, Location='http://127.0.0.1:8000/login', số bản ghi SV A=0",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-005_PASS.png,Nhi,02/01/2027
+TC-CE-006,"Gửi kèm student_id=6 (SV B) -> bản ghi SV A=1, bản ghi SV B=0",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-006_PASS.png,Nhi,02/01/2027
+TC-CE-007,"error_code='CERT_REQUEST_DUPLICATE', msg='Bạn đã có yêu cầu cùng loại giấy xác nhận đang chờ xử lý.', số bản ghi: 1->1",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-007_PASS.png,Nhi,02/01/2027
+TC-CE-008,"Gửi transcript khi đã có enrollment pending -> code='CERT_REQUEST_CREATED', tổng dòng=2",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-008_PASS.png,Nhi,02/01/2027
+TC-CE-009,"SV B gửi enrollment khi SV A đang pending -> code='CERT_REQUEST_CREATED', số dòng SV B=1",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-009_PASS.png,Nhi,02/01/2027
+TC-CE-010,10 POST song song -> tạo 1 bản ghi enrollment pending (HTTP codes={302}),PASS,,evidence/bai2/giay-xac-nhan/TC-CE-010_PASS.png,Nhi,02/01/2027
+TC-CE-011,Double click nút gửi -> số bản ghi enrollment pending=1,PASS,,evidence/bai2/giay-xac-nhan/TC-CE-011_PASS.png,Nhi,02/01/2027
+TC-CE-012,"Gửi lại sau completed='CERT_REQUEST_CREATED', sau rejected='CERT_REQUEST_CREATED', tổng dòng=4",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-012_PASS.png,Nhi,02/01/2027
+TC-CE-013,"3 dòng đủ 8 cột=True | Thứ tự từ trên xuống: ['Giấy xác nhận học phí', 'Giấy xác nhận kết quả học tập', 'Giấy xác nhận đang học tại trường']",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-013_PASS.png,Nhi,02/01/2027
+TC-CE-014,"Cùng created_at -> thứ tự hiển thị ID=[61, 60], mã=['CERT-SAME-02', 'CERT-SAME-01']",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-014_PASS.png,Nhi,02/01/2027
+TC-CE-015,"Số dòng=0, thông báo rỗng='Bạn chưa có yêu cầu cấp giấy xác nhận.'",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-015_PASS.png,Nhi,02/01/2027
+TC-CE-016,"Nhãn trạng thái thực tế: {'cancelled': 'Đã hủy', 'rejected': 'Bị từ chối', 'completed': 'Đã hoàn thành', 'pending': 'Chờ xử lý'}",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-016_PASS.png,Nhi,02/01/2027
+TC-CE-017,"SV A tạo 'CERT-01MB942J7VMM7W15AFRMWNJJRV' -> đăng nhập SV B thấy 0 dòng, có chứa mã A=False",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-017_PASS.png,Nhi,02/01/2027
+TC-CE-018,"code='CERT_REQUEST_CANCELLED', dòng lịch sử=1, status='cancelled' ('Đã hủy')",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-018_PASS.png,Nhi,02/01/2027
+TC-CE-019,"Gửi lại enrollment sau khi hủy -> code='CERT_REQUEST_CREATED', tổng dòng=2, dòng mới nhất='pending'",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-019_PASS.png,Nhi,02/01/2027
+TC-CE-020,"Bấm Không trong hộp thoại hủy -> modal còn mở=False, trạng thái dòng vẫn='pending'",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-020_PASS.png,Nhi,02/01/2027
+TC-CE-021,"DELETE đơn cancelled (HTTP=302) -> error_code='CERT_CANCEL_NOT_ALLOWED', msg='Chỉ có thể hủy yêu cầu đang chờ xử lý.', CSDL status='cancelled'",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-021_PASS.png,Nhi,02/01/2027
+TC-CE-022,"DELETE đơn completed (HTTP=302) -> error_code='CERT_CANCEL_NOT_ALLOWED', msg='Chỉ có thể hủy yêu cầu đang chờ xử lý.', CSDL status='completed'",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-022_PASS.png,Nhi,02/01/2027
+TC-CE-023,"DELETE đơn rejected (HTTP=302) -> error_code='CERT_CANCEL_NOT_ALLOWED', msg='Chỉ có thể hủy yêu cầu đang chờ xử lý.', CSDL status='rejected'",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-023_PASS.png,Nhi,02/01/2027
+TC-CE-024,"SV B gửi DELETE id=72 của SV A -> HTTP 404, trạng thái đơn SV A vẫn pending=True",PASS,,evidence/bai2/giay-xac-nhan/TC-CE-024_PASS.png,Nhi,02/01/2027
+TC-CE-025,Gửi DELETE id=999999 không tồn tại -> HTTP 404,PASS,,evidence/bai2/giay-xac-nhan/TC-CE-025_PASS.png,Nhi,02/01/2027
