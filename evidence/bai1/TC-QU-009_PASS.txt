@@ -1,0 +1,49 @@
+Test case: TC-QU-009
+Status: PASS
+Run at: 2027-01-02T03:46:06+01:00
+Runner: PHPUnit (PHP 8.5.13)
+Source: tests/Regression/Bai1Test.php
+
+Expected:
+{
+    "base": 13500000,
+    "creditBalance": 1,
+    "total": 13499999,
+    "installments": [
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1124999
+    ]
+}
+
+Actual:
+{
+    "base": 13500000,
+    "creditBalance": 1,
+    "total": 13499999,
+    "installments": [
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1125000,
+        1124999
+    ]
+}
+
+Run-level evidence: evidence/bai1/junit.xml; evidence/bai1/phpunit_log.txt; evidence/bai1/ket_qua_bai1.csv
