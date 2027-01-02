@@ -1,0 +1,287 @@
+PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.13
+Configuration: C:\kpkt-git\phpunit.xml
+
+.....[41;37mF[0m......[41;37mF[0m[41;37mF[0m..............[41;37mF[0m.....[41;37mF[0m[41;37mF[0m.........[41;37mF[0m[41;37mF[0m......[41;37mF[0m..[41;37mF[0m[41;37mF[0m.[41;37mF[0m..[41;37mF[0m   63 / 63 (100%)
+
+Time: 00:00.151, Memory: 20.00 MB
+
+[4mBai1 (Tests\Regression\Bai1)[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-002[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-003[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-004[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-005[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-008[0m
+[31m ✘ [0mTin chi[2m with [22m[36mTC-CL-009[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m-    'allowed' => true,                        [0m
+   [31m├[0m [41;37m-    'code' => null,                           [0m
+   [31m├[0m [41;37m+    'allowed' => false,                       [0m
+   [31m├[0m [41;37m+    'code' => 'REG_CREDIT_LIMIT',             [0m
+   [31m├[0m [41;37m     'total_credits' => 30,                    [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:82
+   [31m┴[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-011[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-014[0m
+[32m ✔ [0mTin chi[2m with [22m[36mTC-CL-015[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-001[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-002[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-003[0m
+[31m ✘ [0mTrung lich[2m with [22m[36mTC-SC-005[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that true is identical to false.[0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:113
+   [31m┴[0m
+[31m ✘ [0mTrung lich[2m with [22m[36mTC-SC-006[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that true is identical to false.[0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:113
+   [31m┴[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-007[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-011[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-012[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-014[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-016[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-018[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-020[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-021[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-022[0m
+[32m ✔ [0mTrung lich[2m with [22m[36mTC-SC-026[0m
+[32m ✔ [0mTien quyet[2m with [22m[36mTC-PR-002[0m
+[32m ✔ [0mTien quyet[2m with [22m[36mTC-PR-003[0m
+[32m ✔ [0mTien quyet[2m with [22m[36mTC-PR-005[0m
+[32m ✔ [0mTien quyet[2m with [22m[36mTC-PR-008[0m
+[31m ✘ [0mTien quyet[2m with [22m[36mTC-PR-009[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m     'missing' => Array &1 [                   [0m
+   [31m├[0m [41;37m         0 => 2,                               [0m
+   [31m├[0m [41;37m-        1 => 3,                               [0m
+   [31m├[0m [41;37m+        1 => 2,                               [0m
+   [31m├[0m [41;37m+        2 => 3,                               [0m
+   [31m├[0m [41;37m+        3 => 3,                               [0m
+   [31m├[0m [41;37m     ],                                        [0m
+   [31m├[0m [41;37m     'isSatisfied' => false,                   [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:131
+   [31m┴[0m
+[32m ✔ [0mTien quyet[2m with [22m[36mTC-PR-010[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-001[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-002[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-003[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-005[0m
+[31m ✘ [0mHoc phi[2m with [22m[36mTC-TU-006[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m     'base' => 6750000,                        [0m
+   [31m├[0m [41;37m     'creditBalance' => 1,                     [0m
+   [31m├[0m [41;37m-    'total' => 6749999,                       [0m
+   [31m├[0m [41;37m+    'total' => 6750000,                       [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:162
+   [31m┴[0m
+[31m ✘ [0mHoc phi[2m with [22m[36mTC-TU-007[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m     'base' => 6750000,                        [0m
+   [31m├[0m [41;37m     'creditBalance' => 123457,                [0m
+   [31m├[0m [41;37m-    'total' => 6626543,                       [0m
+   [31m├[0m [41;37m+    'total' => 6650000,                       [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:162
+   [31m┴[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-009[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-010[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-011[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-013[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-014[0m
+[32m ✔ [0mHoc phi[2m with [22m[36mTC-TU-015[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-001[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-002[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-003[0m
+[31m ✘ [0mTra gop[2m with [22m[36mTC-IN-005[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m-    0 => 34,                                  [0m
+   [31m├[0m [41;37m+    0 => 33,                                  [0m
+   [31m├[0m [41;37m     1 => 33,                                  [0m
+   [31m├[0m [41;37m-    2 => 33,                                  [0m
+   [31m├[0m [41;37m+    2 => 34,                                  [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:186
+   [31m┴[0m
+[31m ✘ [0mTra gop[2m with [22m[36mTC-IN-007[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m-    0 => 83334,                               [0m
+   [31m├[0m [41;37m+    0 => 83333,                               [0m
+   [31m├[0m [41;37m     1 => 83334,                               [0m
+   [31m├[0m [41;37m     2 => 83334,                               [0m
+   [31m├[0m [41;37m     3 => 83334,                               [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m     8 => 83334,                               [0m
+   [31m├[0m [41;37m     9 => 83334,                               [0m
+   [31m├[0m [41;37m     10 => 83334,                              [0m
+   [31m├[0m [41;37m-    11 => 83333,                              [0m
+   [31m├[0m [41;37m+    11 => 83334,                              [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:186
+   [31m┴[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-009[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-010[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-012[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-013[0m
+[32m ✔ [0mTra gop[2m with [22m[36mTC-IN-015[0m
+[32m ✔ [0mDang ky[2m with [22m[36mTC-EL-001[0m
+[31m ✘ [0mDang ky[2m with [22m[36mTC-EL-002[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m-    'allowed' => true,                        [0m
+   [31m├[0m [41;37m-    'code' => null,                           [0m
+   [31m├[0m [41;37m+    'allowed' => false,                       [0m
+   [31m├[0m [41;37m+    'code' => 'REG_CREDIT_LIMIT',             [0m
+   [31m├[0m [41;37m     'total_credits' => 30,                    [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:220
+   [31m┴[0m
+[32m ✔ [0mDang ky[2m with [22m[36mTC-EL-003[0m
+[32m ✔ [0mDang ky[2m with [22m[36mTC-EL-005[0m
+[31m ✘ [0mDang ky[2m with [22m[36mTC-EL-008[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m     'allowed' => false,                       [0m
+   [31m├[0m [41;37m-    'code' => 'REG_CREDIT_LIMIT',             [0m
+   [31m├[0m [41;37m+    'code' => 'REG_SCHEDULE_CONFLICT',        [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:220
+   [31m┴[0m
+[31m ✘ [0mDang ky[2m with [22m[36mTC-EL-010[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m     'allowed' => false,                       [0m
+   [31m├[0m [41;37m-    'code' => 'REG_CREDIT_INPUT',             [0m
+   [31m├[0m [41;37m+    'code' => 'REG_SCHEDULE_CONFLICT',        [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:220
+   [31m┴[0m
+[32m ✔ [0mBao gia[2m with [22m[36mTC-QU-002[0m
+[31m ✘ [0mBao gia[2m with [22m[36mTC-QU-003[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m     'creditBalance' => 100000,                [0m
+   [31m├[0m [41;37m     'total' => 1250000,                       [0m
+   [31m├[0m [41;37m     'installments' => Array &1 [              [0m
+   [31m├[0m [41;37m-        0 => 178572,                          [0m
+   [31m├[0m [41;37m-        1 => 178572,                          [0m
+   [31m├[0m [41;37m-        2 => 178572,                          [0m
+   [31m├[0m [41;37m+        0 => 178571,                          [0m
+   [31m├[0m [41;37m+        1 => 178571,                          [0m
+   [31m├[0m [41;37m+        2 => 178571,                          [0m
+   [31m├[0m [41;37m         3 => 178571,                          [0m
+   [31m├[0m [41;37m-        4 => 178571,                          [0m
+   [31m├[0m [41;37m-        5 => 178571,                          [0m
+   [31m├[0m [41;37m-        6 => 178571,                          [0m
+   [31m├[0m [41;37m+        4 => 178572,                          [0m
+   [31m├[0m [41;37m+        5 => 178572,                          [0m
+   [31m├[0m [41;37m+        6 => 178572,                          [0m
+   [31m├[0m [41;37m     ],                                        [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:245
+   [31m┴[0m
+[32m ✔ [0mBao gia[2m with [22m[36mTC-QU-004[0m
+[32m ✔ [0mBao gia[2m with [22m[36mTC-QU-008[0m
+[31m ✘ [0mBao gia[2m with [22m[36mTC-QU-009[0m
+   [31m┐[0m
+   [31m├[0m [41;37mFailed asserting that two arrays are identical.[0m
+   [31m├[0m [41;37m--- Expected                                   [0m
+   [31m├[0m [41;37m+++ Actual                                     [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m Array &0 [                                    [0m
+   [31m├[0m [41;37m     'base' => 13500000,                       [0m
+   [31m├[0m [41;37m     'creditBalance' => 1,                     [0m
+   [31m├[0m [41;37m-    'total' => 13499999,                      [0m
+   [31m├[0m [41;37m+    'total' => 13500000,                      [0m
+   [31m├[0m [41;37m     'installments' => Array &1 [              [0m
+   [31m├[0m [41;37m         0 => 1125000,                         [0m
+   [31m├[0m [41;37m         1 => 1125000,                         [0m
+   [31m├[0m [41;37m@@ @@                                          [0m
+   [31m├[0m [41;37m         8 => 1125000,                         [0m
+   [31m├[0m [41;37m         9 => 1125000,                         [0m
+   [31m├[0m [41;37m         10 => 1125000,                        [0m
+   [31m├[0m [41;37m-        11 => 1124999,                        [0m
+   [31m├[0m [41;37m+        11 => 1125000,                        [0m
+   [31m├[0m [41;37m     ],                                        [0m
+   [31m├[0m [41;37m ]                                             [0m
+   [31m│[0m
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:42
+   [31m│[0m C:\kpkt-git\tests\Regression\Bai1Test.php:245
+   [31m┴[0m
+
+[37;41mFAILURES![0m
+[37;41mTests: 63[0m[37;41m, Assertions: 63[0m[37;41m, Failures: 13[0m[37;41m.[0m
