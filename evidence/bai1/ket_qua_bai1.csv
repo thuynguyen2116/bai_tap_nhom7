@@ -19,7 +19,7 @@ TC-SC-012,true,PASS
 TC-SC-014,true,PASS
 TC-SC-016,true,PASS
 TC-SC-018,true,PASS
-TC-SC-020,false,FAIL
+TC-SC-020,true,PASS
 TC-SC-021,"""InvalidArgumentException""",PASS
 TC-SC-022,"""InvalidArgumentException""",PASS
 TC-SC-026,"""InvalidArgumentException""",PASS
