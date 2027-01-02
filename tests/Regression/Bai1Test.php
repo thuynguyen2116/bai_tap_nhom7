@@ -124,6 +124,13 @@ class Bai1Test extends TestCase
             'TC-CL-011' => [28, 3, $vuot + ['total_credits' => 31]],
             'TC-CL-014' => [100, 50, $vuot + ['total_credits' => 150]],
             'TC-CL-015' => [12, 3, ['allowed' => true, 'code' => null, 'current_credits' => 12, 'requested_credits' => 3, 'total_credits' => 15, 'max_credits' => 30]],
+            'TC-CL-001' => [12, 3, $ok(15)],
+            'TC-CL-006' => [-1, 0, $sai],
+            'TC-CL-007' => [35, -1, $sai],
+            'TC-CL-010' => [0, 30, $ok(30)],
+            'TC-CL-012' => [30, 1, $vuot],
+            'TC-CL-013' => [0, 31, $vuot],
+            'TC-CL-016' => [28, 5, $vuot + ['current_credits' => 28, 'requested_credits' => 5, 'total_credits' => 33, 'max_credits' => 30]],
         ];
     }
 
@@ -155,6 +162,19 @@ class Bai1Test extends TestCase
             'TC-SC-021' => [$cu, $t2('09:00', '09:00'), $loi],
             'TC-SC-022' => [$cu, $t2('11:00', '09:00'), $loi],
             'TC-SC-026' => [$cu, $t2('8h', '10:00'), $loi],
+            'TC-SC-004' => [$cu, $t2('06:00', '07:00'), false],
+            'TC-SC-008' => [$cu, $t2('06:00', '08:01'), true],
+            'TC-SC-009' => [$cu, $t2('10:01', '12:00'), false],
+            'TC-SC-010' => [$cu, $t2('09:00', '11:00'), true],
+            'TC-SC-013' => [$cu, $t2('07:00', '11:00'), true],
+            'TC-SC-015' => [$cu, $t2('08:00', '09:00'), true],
+            'TC-SC-017' => [[$t2('08:00', '10:00'), $t2('13:00', '15:00')], $t2('10:00', '13:00'), false],
+            'TC-SC-019' => [$cu, $t2('10:00:00', '12:00:00'), false],
+            'TC-SC-023' => [$cu, $t2('10:00', '10:01'), false],
+            'TC-SC-024' => [$cu, $t2('25:00', '26:00'), $loi],
+            'TC-SC-025' => [$cu, $t2('08:60', '10:00'), $loi],
+            'TC-SC-027' => [$cu, $t2('', '10:00'), $loi],
+            'TC-SC-028' => [[$t2('10:00', '08:00')], $t2('13:00', '15:00'), $loi],
         ];
     }
 
@@ -173,6 +193,11 @@ class Bai1Test extends TestCase
             'TC-PR-008' => [[], [], []],
             'TC-PR-009' => [[2, 2, 3, 3], [], [2, 3]],
             'TC-PR-010' => [[1, 1], [1], []],
+            'TC-PR-001' => [[1, 2], [1, 2], []],
+            'TC-PR-004' => [[1, 2, 3], [1], [2, 3]],
+            'TC-PR-006' => [[1], [2], [1]],
+            'TC-PR-007' => [[], [1, 2], []],
+            'TC-PR-011' => [[1, 2], [1, 1], [2]],
         ];
     }
 
@@ -203,14 +228,22 @@ class Bai1Test extends TestCase
             'TC-TU-013' => [-1, 0, 0, 0, 0],
             'TC-TU-014' => [10, -1, 4_500_000, 0, 4_500_000],
             'TC-TU-015' => [-5, -100_000, 0, 0, 0],
+            'TC-TU-004' => [30, 0, 13_500_000, 0, 13_500_000],
+            'TC-TU-008' => [2, 899_999, 900_000, 899_999, 1],
+            'TC-TU-012' => [0, 500_000, 0, 500_000, 0],
+            'TC-TU-016' => [-2, 100_000, 0, 100_000, 0],
+            'TC-TU-017' => [3, 50_000, 1_350_000, 50_000, 1_300_000],
+            'TC-TU-018' => [3, null, 1_350_000, 0, 1_350_000],
         ];
     }
 
     #[DataProvider('hocPhi')]
-    public function test_hoc_phi(int $credits, int $balance, int $base, int $applied, int $total): void
+    public function test_hoc_phi(int $credits, ?int $balance, int $base, int $applied, int $total): void
     {
         $expected = ['base' => $base, 'creditBalance' => $applied, 'total' => $total];
-        $this->kiemTra($expected, fn () => self::lay((new TuitionCalculator)->calculate($credits, $balance), $expected));
+        $this->kiemTra($expected, fn () => self::lay($balance === null
+            ? (new TuitionCalculator)->calculate($credits)
+            : (new TuitionCalculator)->calculate($credits, $balance), $expected));
     }
 
     public static function traGop(): array
@@ -228,6 +261,12 @@ class Bai1Test extends TestCase
             'TC-IN-012' => [1000, 0, $loi],
             'TC-IN-013' => [1000, 13, $loi],
             'TC-IN-015' => [-1, 3, $loi],
+            'TC-IN-004' => [100, 2, [50, 50]],
+            'TC-IN-006' => [11, 12, [...array_fill(0, 11, 1), 0]],
+            'TC-IN-008' => [2, 5, [1, 1, 0, 0, 0]],
+            'TC-IN-011' => [1, 2, [1, 0]],
+            'TC-IN-014' => [1000, -1, $loi],
+            'TC-IN-016' => [-1, 0, $loi],
         ];
     }
 
@@ -250,10 +289,15 @@ class Bai1Test extends TestCase
             'TC-EL-005' => [12, $trung, [1], [], $tuChoi('REG_SCHEDULE_CONFLICT')],
             'TC-EL-008' => [28, $trung, [], [], $tuChoi('REG_CREDIT_LIMIT')],
             'TC-EL-010' => [-1, $trung, [1], [], $tuChoi('REG_CREDIT_INPUT')],
+            'TC-EL-004' => [12, $trung, [], [], $tuChoi('REG_SCHEDULE_CONFLICT')],
+            'TC-EL-006' => [28, $khong, [], [], $tuChoi('REG_CREDIT_LIMIT')],
+            'TC-EL-007' => [28, $khong, [1], [], $tuChoi('REG_CREDIT_LIMIT')],
+            'TC-EL-009' => [28, $trung, [1], [], $tuChoi('REG_CREDIT_LIMIT')],
+            'TC-EL-013' => [12, $khong, null, [], ['allowed' => true, 'code' => null, 'total_credits' => 15]],
         ];
     }
 
-    private static function danhGia(int $current, array $candidate, array $required, array $passed): array
+    private static function danhGia(int $current, array $candidate, ?array $required, array $passed): array
     {
         $service = new RegistrationEligibilityService(
             new CreditLoadPolicy,
@@ -262,11 +306,11 @@ class Bai1Test extends TestCase
             new CourseResultProviderStub($passed),
         );
 
-        return $service->evaluate(1, $current, 3, [self::lich(2, '08:00', '10:00')], $candidate, $required);
+        return $service->evaluate(1, $current, 3, [self::lich(2, '08:00', '10:00')], $candidate, ...($required === null ? [] : [$required]));
     }
 
     #[DataProvider('dangKy')]
-    public function test_dang_ky(int $current, array $candidate, array $required, array $passed, array $expected): void
+    public function test_dang_ky(int $current, array $candidate, ?array $required, array $passed, array $expected): void
     {
         $this->kiemTra($expected, function () use ($current, $candidate, $required, $passed, $expected) {
             $r = self::danhGia($current, $candidate, $required, $passed);
@@ -286,6 +330,11 @@ class Bai1Test extends TestCase
             'TC-QU-004' => [[0, 0, 1], 0, 0, 0, [0]],
             'TC-QU-008' => [[2, 2_000_000, 5], 900_000, 2_000_000, 0, [0, 0, 0, 0, 0]],
             'TC-QU-009' => [[30, 1, 12], 13_500_000, 1, 13_499_999, [...array_fill(0, 11, 1_125_000), 1_124_999]],
+            'TC-QU-001' => [[15, 0, 3], 6_750_000, 0, 6_750_000, [2_250_000, 2_250_000, 2_250_000]],
+            'TC-QU-005' => [[0, 500_000, 12], 0, 500_000, 0, array_fill(0, 12, 0)],
+            'TC-QU-006' => [[1, 1, 12], 450_000, 1, 449_999, [...array_fill(0, 11, 37_500), 37_499]],
+            'TC-QU-007' => [[4, 1_800_000, 4], 1_800_000, 1_800_000, 0, [0, 0, 0, 0]],
+            'TC-QU-010' => [[-3, -5, 2], 0, 0, 0, [0, 0]],
         ];
     }
 
@@ -297,5 +346,53 @@ class Bai1Test extends TestCase
             (new InvoiceQuotationService(new TuitionCalculator, new InstallmentCalculator))->quote(...$args),
             $expected,
         ));
+    }
+
+    public static function cauTrucDauRa(): array
+    {
+        return [
+            'TC-EL-011' => [[1], ['du_4_khoa' => true]],
+            'TC-EL-012' => [[], ['du_4_khoa' => true, 'code' => 'REG_PREREQUISITE', 'co_message' => true]],
+        ];
+    }
+
+    #[DataProvider('cauTrucDauRa')]
+    public function test_cau_truc_dau_ra(array $passed, array $expected): void
+    {
+        $this->kiemTra($expected, function () use ($passed, $expected) {
+            $r = self::danhGia(12, self::lich(3, '08:00', '10:00'), [1], $passed);
+            $thieu = array_diff(['allowed', 'code', 'message', 'details'], array_keys($r));
+            $actual = ['du_4_khoa' => $thieu === []];
+            if (isset($expected['code'])) {
+                $actual['code'] = $r['code'] ?? null;
+                $actual['co_message'] = trim((string) ($r['message'] ?? '')) !== '';
+                // Đọc message trong log để xác nhận nêu đúng nguyên nhân
+                fwrite(STDOUT, PHP_EOL . 'TC-EL-012 message: ' . ($r['message'] ?? '(không có)') . PHP_EOL);
+            }
+
+            return $actual;
+        });
+    }
+
+    public function test_tich_hop_module_that(): void
+    {
+        $f = fopen(self::LOG, 'a');
+        fputcsv($f, ['TC-EL-014', 'Chưa có module kết quả học tập thật', 'BLOCKED'], ',', '"', '');
+        fclose($f);
+        $this->markTestSkipped('TC-EL-014: chờ module CourseResultProvider thật.');
+    }
+
+    public static function baoGiaLoi(): array
+    {
+        return [
+            'TC-QU-011' => [0],
+            'TC-QU-012' => [13],
+        ];
+    }
+
+    #[DataProvider('baoGiaLoi')]
+    public function test_bao_gia_so_dot_sai(int $parts): void
+    {
+        $this->kiemTra('InvalidArgumentException', fn () => (new InvoiceQuotationService(new TuitionCalculator, new InstallmentCalculator))->quote(3, 0, $parts));
     }
 }
