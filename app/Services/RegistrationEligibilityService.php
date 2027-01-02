@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Contracts\CourseResultProvider;
+use App\Support\DefectSwitch;
 
 class RegistrationEligibilityService
 {
@@ -27,6 +28,12 @@ class RegistrationEligibilityService
         array $candidateSlot,
         array $requiredCourseIds = [],
     ): array {
+        $scheduleCheckedFirst = (new DefectSwitch)->active('integration_registration_check_order');
+
+        if ($scheduleCheckedFirst && $this->scheduleConflicts->hasConflict($registeredSlots, $candidateSlot)) {
+            return $this->scheduleConflictResult();
+        }
+
         $creditDecision = $this->creditLoad->evaluate($currentCredits, $requestedCredits);
         if (! $creditDecision['allowed']) {
             return [
@@ -39,7 +46,7 @@ class RegistrationEligibilityService
             ];
         }
 
-        if ($this->scheduleConflicts->hasConflict($registeredSlots, $candidateSlot)) {
+        if (! $scheduleCheckedFirst && $this->scheduleConflicts->hasConflict($registeredSlots, $candidateSlot)) {
             return $this->scheduleConflictResult();
         }
 

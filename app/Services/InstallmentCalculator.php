@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Support\DefectSwitch;
 use InvalidArgumentException;
 
 class InstallmentCalculator
@@ -19,9 +20,13 @@ class InstallmentCalculator
         $baseAmount = intdiv($totalAmount, $numberOfInstallments);
         $remainder = $totalAmount % $numberOfInstallments;
         $installments = [];
+        $putRemainderAtEnd = (new DefectSwitch)->active('unit_installment_remainder_order');
 
         for ($index = 0; $index < $numberOfInstallments; $index++) {
-            $installments[] = $baseAmount + ($index < $remainder ? 1 : 0);
+            $getsRemainder = $putRemainderAtEnd
+                ? $index >= $numberOfInstallments - $remainder
+                : $index < $remainder;
+            $installments[] = $baseAmount + ($getsRemainder ? 1 : 0);
         }
 
         return $installments;
