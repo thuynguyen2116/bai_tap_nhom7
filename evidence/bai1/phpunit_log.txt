@@ -1,0 +1,287 @@
+﻿PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.13
+Configuration: C:\ktpm\phpunit.xml
+
+.....F......FF..............F.....FF.........FF......F..FF.F..F   63 / 63 (100%)
+
+Time: 00:00.156, Memory: 20.00 MB
+
+Bai1 (Tests\Regression\Bai1)
+ ✔ Tin chi with data set "TC-CL-002"
+ ✔ Tin chi with data set "TC-CL-003"
+ ✔ Tin chi with data set "TC-CL-004"
+ ✔ Tin chi with data set "TC-CL-005"
+ ✔ Tin chi with data set "TC-CL-008"
+ ✘ Tin chi with data set "TC-CL-009"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │ -    'allowed' => true,
+   │ -    'code' => null,
+   │ +    'allowed' => false,
+   │ +    'code' => 'REG_CREDIT_LIMIT',
+   │      'total_credits' => 30,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:133
+   │
+ ✔ Tin chi with data set "TC-CL-011"
+ ✔ Tin chi with data set "TC-CL-014"
+ ✔ Tin chi with data set "TC-CL-015"
+ ✔ Trung lich with data set "TC-SC-001"
+ ✔ Trung lich with data set "TC-SC-002"
+ ✔ Trung lich with data set "TC-SC-003"
+ ✘ Trung lich with data set "TC-SC-005"
+   │
+   │ Failed asserting that true is identical to false.
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:164
+   │
+ ✘ Trung lich with data set "TC-SC-006"
+   │
+   │ Failed asserting that true is identical to false.
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:164
+   │
+ ✔ Trung lich with data set "TC-SC-007"
+ ✔ Trung lich with data set "TC-SC-011"
+ ✔ Trung lich with data set "TC-SC-012"
+ ✔ Trung lich with data set "TC-SC-014"
+ ✔ Trung lich with data set "TC-SC-016"
+ ✔ Trung lich with data set "TC-SC-018"
+ ✔ Trung lich with data set "TC-SC-020"
+ ✔ Trung lich with data set "TC-SC-021"
+ ✔ Trung lich with data set "TC-SC-022"
+ ✔ Trung lich with data set "TC-SC-026"
+ ✔ Tien quyet with data set "TC-PR-002"
+ ✔ Tien quyet with data set "TC-PR-003"
+ ✔ Tien quyet with data set "TC-PR-005"
+ ✔ Tien quyet with data set "TC-PR-008"
+ ✘ Tien quyet with data set "TC-PR-009"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      'missing' => Array &1 [
+   │          0 => 2,
+   │ -        1 => 3,
+   │ +        1 => 2,
+   │ +        2 => 3,
+   │ +        3 => 3,
+   │      ],
+   │      'isSatisfied' => false,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:182
+   │
+ ✔ Tien quyet with data set "TC-PR-010"
+ ✔ Hoc phi with data set "TC-TU-001"
+ ✔ Hoc phi with data set "TC-TU-002"
+ ✔ Hoc phi with data set "TC-TU-003"
+ ✔ Hoc phi with data set "TC-TU-005"
+ ✘ Hoc phi with data set "TC-TU-006"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      'base' => 6750000,
+   │      'creditBalance' => 1,
+   │ -    'total' => 6749999,
+   │ +    'total' => 6750000,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:213
+   │
+ ✘ Hoc phi with data set "TC-TU-007"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      'base' => 6750000,
+   │      'creditBalance' => 123457,
+   │ -    'total' => 6626543,
+   │ +    'total' => 6650000,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:213
+   │
+ ✔ Hoc phi with data set "TC-TU-009"
+ ✔ Hoc phi with data set "TC-TU-010"
+ ✔ Hoc phi with data set "TC-TU-011"
+ ✔ Hoc phi with data set "TC-TU-013"
+ ✔ Hoc phi with data set "TC-TU-014"
+ ✔ Hoc phi with data set "TC-TU-015"
+ ✔ Tra gop with data set "TC-IN-001"
+ ✔ Tra gop with data set "TC-IN-002"
+ ✔ Tra gop with data set "TC-IN-003"
+ ✘ Tra gop with data set "TC-IN-005"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │ -    0 => 34,
+   │ +    0 => 33,
+   │      1 => 33,
+   │ -    2 => 33,
+   │ +    2 => 34,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:237
+   │
+ ✘ Tra gop with data set "TC-IN-007"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │ -    0 => 83334,
+   │ +    0 => 83333,
+   │      1 => 83334,
+   │      2 => 83334,
+   │      3 => 83334,
+   │ @@ @@
+   │      8 => 83334,
+   │      9 => 83334,
+   │      10 => 83334,
+   │ -    11 => 83333,
+   │ +    11 => 83334,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:237
+   │
+ ✔ Tra gop with data set "TC-IN-009"
+ ✔ Tra gop with data set "TC-IN-010"
+ ✔ Tra gop with data set "TC-IN-012"
+ ✔ Tra gop with data set "TC-IN-013"
+ ✔ Tra gop with data set "TC-IN-015"
+ ✔ Dang ky with data set "TC-EL-001"
+ ✘ Dang ky with data set "TC-EL-002"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │ -    'allowed' => true,
+   │ -    'code' => null,
+   │ +    'allowed' => false,
+   │ +    'code' => 'REG_CREDIT_LIMIT',
+   │      'total_credits' => 30,
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:271
+   │
+ ✔ Dang ky with data set "TC-EL-003"
+ ✔ Dang ky with data set "TC-EL-005"
+ ✘ Dang ky with data set "TC-EL-008"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      'allowed' => false,
+   │ -    'code' => 'REG_CREDIT_LIMIT',
+   │ +    'code' => 'REG_SCHEDULE_CONFLICT',
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:271
+   │
+ ✘ Dang ky with data set "TC-EL-010"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      'allowed' => false,
+   │ -    'code' => 'REG_CREDIT_INPUT',
+   │ +    'code' => 'REG_SCHEDULE_CONFLICT',
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:271
+   │
+ ✔ Bao gia with data set "TC-QU-002"
+ ✘ Bao gia with data set "TC-QU-003"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │      'creditBalance' => 100000,
+   │      'total' => 1250000,
+   │      'installments' => Array &1 [
+   │ -        0 => 178572,
+   │ -        1 => 178572,
+   │ -        2 => 178572,
+   │ +        0 => 178571,
+   │ +        1 => 178571,
+   │ +        2 => 178571,
+   │          3 => 178571,
+   │ -        4 => 178571,
+   │ -        5 => 178571,
+   │ -        6 => 178571,
+   │ +        4 => 178572,
+   │ +        5 => 178572,
+   │ +        6 => 178572,
+   │      ],
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:296
+   │
+ ✔ Bao gia with data set "TC-QU-004"
+ ✔ Bao gia with data set "TC-QU-008"
+ ✘ Bao gia with data set "TC-QU-009"
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      'base' => 13500000,
+   │      'creditBalance' => 1,
+   │ -    'total' => 13499999,
+   │ +    'total' => 13500000,
+   │      'installments' => Array &1 [
+   │          0 => 1125000,
+   │          1 => 1125000,
+   │ @@ @@
+   │          8 => 1125000,
+   │          9 => 1125000,
+   │          10 => 1125000,
+   │ -        11 => 1124999,
+   │ +        11 => 1125000,
+   │      ],
+   │  ]
+   │
+   │ C:\ktpm\tests\Regression\Bai1Test.php:93
+   │ C:\ktpm\tests\Regression\Bai1Test.php:296
+   │
+
+FAILURES!
+Tests: 63, Assertions: 63, Failures: 13.
