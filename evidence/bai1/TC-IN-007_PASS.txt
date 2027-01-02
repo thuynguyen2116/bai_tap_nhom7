@@ -1,6 +1,6 @@
 Test case: TC-IN-007
-Status: FAIL
-Run at: 2027-01-01T18:02:46+01:00
+Status: PASS
+Run at: 2027-01-01T18:26:28+01:00
 Runner: PHPUnit (PHP 8.5.13)
 Source: tests/Regression/Bai1Test.php
 
@@ -22,7 +22,6 @@ Expected:
 
 Actual:
 [
-    83333,
     83334,
     83334,
     83334,
@@ -33,8 +32,8 @@ Actual:
     83334,
     83334,
     83334,
-    83334
+    83334,
+    83333
 ]
 
 Run-level evidence: evidence/bai1/junit.xml; evidence/bai1/phpunit_log.txt; evidence/bai1/ket_qua_bai1.csv
-Failure: PHPUnit assertSame assertion failed because expected and actual values differ.

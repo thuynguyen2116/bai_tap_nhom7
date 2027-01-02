@@ -1,293 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite name="Tests\Regression\Bai1Test" file="C:\kpkt-git\tests\Regression\Bai1Test.php" tests="63" assertions="63" errors="0" failures="13" skipped="0" time="0.525946">
-    <testsuite name="Tests\Regression\Bai1Test::test_tin_chi" tests="9" assertions="9" errors="0" failures="1" skipped="0" time="0.068058">
-      <testcase name="test_tin_chi with data set &quot;TC-CL-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.027133"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.005360"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-004&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004609"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003930"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004340"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008313">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_tin_chi with data set "TC-CL-009"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
--    'allowed' =&gt; true,
--    'code' =&gt; null,
-+    'allowed' =&gt; false,
-+    'code' =&gt; 'REG_CREDIT_LIMIT',
-     'total_credits' =&gt; 30,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:133</failure>
-      </testcase>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-011&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.005248"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-014&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004834"/>
-      <testcase name="test_tin_chi with data set &quot;TC-CL-015&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004290"/>
+  <testsuite name="Tests\Regression\Bai1Test" file="C:\kpkt-git\tests\Regression\Bai1Test.php" tests="63" assertions="63" errors="0" failures="1" skipped="0" time="0.207630">
+    <testsuite name="Tests\Regression\Bai1Test::test_tin_chi" tests="9" assertions="9" errors="0" failures="0" skipped="0" time="0.041870">
+      <testcase name="test_tin_chi with data set &quot;TC-CL-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.018477"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003273"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-004&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002055"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002216"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002802"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002878"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-011&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002625"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-014&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004778"/>
+      <testcase name="test_tin_chi with data set &quot;TC-CL-015&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="131" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002765"/>
     </testsuite>
-    <testsuite name="Tests\Regression\Bai1Test::test_trung_lich" tests="15" assertions="15" errors="0" failures="2" skipped="0" time="0.110635">
-      <testcase name="test_trung_lich with data set &quot;TC-SC-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006044"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.005839"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006208"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008216">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_trung_lich with data set "TC-SC-005"&#13;
-Failed asserting that true is identical to false.
+    <testsuite name="Tests\Regression\Bai1Test::test_trung_lich" tests="15" assertions="15" errors="0" failures="1" skipped="0" time="0.043861">
+      <testcase name="test_trung_lich with data set &quot;TC-SC-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003461"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001864"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002780"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002437"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-006&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002189"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-007&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002644"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-011&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002090"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-012&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002510"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-014&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002405"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-016&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002231"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-018&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006136"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-020&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004941">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_trung_lich with data set "TC-SC-020"&#13;
+Failed asserting that false is identical to true.
 &#13;
 C:\kpkt-git\tests\Regression\Bai1Test.php:93
 C:\kpkt-git\tests\Regression\Bai1Test.php:164</failure>
       </testcase>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-006&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008366">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_trung_lich with data set "TC-SC-006"&#13;
-Failed asserting that true is identical to false.
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:164</failure>
-      </testcase>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-007&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006236"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-011&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006755"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-012&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007292"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-014&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007805"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-016&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007284"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-018&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006408"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-020&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.010667"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-021&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007387"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-022&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008485"/>
-      <testcase name="test_trung_lich with data set &quot;TC-SC-026&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007643"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-021&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002464"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-022&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003301"/>
+      <testcase name="test_trung_lich with data set &quot;TC-SC-026&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="162" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002406"/>
     </testsuite>
-    <testsuite name="Tests\Regression\Bai1Test::test_tien_quyet" tests="6" assertions="6" errors="0" failures="1" skipped="0" time="0.056818">
-      <testcase name="test_tien_quyet with data set &quot;TC-PR-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.010367"/>
-      <testcase name="test_tien_quyet with data set &quot;TC-PR-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008859"/>
-      <testcase name="test_tien_quyet with data set &quot;TC-PR-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008324"/>
-      <testcase name="test_tien_quyet with data set &quot;TC-PR-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008508"/>
-      <testcase name="test_tien_quyet with data set &quot;TC-PR-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.012186">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_tien_quyet with data set "TC-PR-009"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
-     'missing' =&gt; Array &amp;1 [
-         0 =&gt; 2,
--        1 =&gt; 3,
-+        1 =&gt; 2,
-+        2 =&gt; 3,
-+        3 =&gt; 3,
-     ],
-     'isSatisfied' =&gt; false,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:182</failure>
-      </testcase>
-      <testcase name="test_tien_quyet with data set &quot;TC-PR-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008575"/>
+    <testsuite name="Tests\Regression\Bai1Test::test_tien_quyet" tests="6" assertions="6" errors="0" failures="0" skipped="0" time="0.016532">
+      <testcase name="test_tien_quyet with data set &quot;TC-PR-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003211"/>
+      <testcase name="test_tien_quyet with data set &quot;TC-PR-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002300"/>
+      <testcase name="test_tien_quyet with data set &quot;TC-PR-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001790"/>
+      <testcase name="test_tien_quyet with data set &quot;TC-PR-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002751"/>
+      <testcase name="test_tien_quyet with data set &quot;TC-PR-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001940"/>
+      <testcase name="test_tien_quyet with data set &quot;TC-PR-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="180" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004540"/>
     </testsuite>
-    <testsuite name="Tests\Regression\Bai1Test::test_hoc_phi" tests="12" assertions="12" errors="0" failures="2" skipped="0" time="0.095967">
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.010432"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008233"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008700"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008273"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-006&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.009864">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_hoc_phi with data set "TC-TU-006"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
-     'base' =&gt; 6750000,
-     'creditBalance' =&gt; 1,
--    'total' =&gt; 6749999,
-+    'total' =&gt; 6750000,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:213</failure>
-      </testcase>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-007&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007914">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_hoc_phi with data set "TC-TU-007"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
-     'base' =&gt; 6750000,
-     'creditBalance' =&gt; 123457,
--    'total' =&gt; 6626543,
-+    'total' =&gt; 6650000,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:213</failure>
-      </testcase>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006902"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006374"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-011&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007282"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-013&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008276"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-014&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006964"/>
-      <testcase name="test_hoc_phi with data set &quot;TC-TU-015&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006753"/>
+    <testsuite name="Tests\Regression\Bai1Test::test_hoc_phi" tests="12" assertions="12" errors="0" failures="0" skipped="0" time="0.026832">
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002719"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002353"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002933"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001733"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-006&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002241"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-007&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002180"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001874"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002453"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-011&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001845"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-013&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001700"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-014&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002470"/>
+      <testcase name="test_hoc_phi with data set &quot;TC-TU-015&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="210" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002332"/>
     </testsuite>
-    <testsuite name="Tests\Regression\Bai1Test::test_tra_gop" tests="10" assertions="10" errors="0" failures="2" skipped="0" time="0.086061">
-      <testcase name="test_tra_gop with data set &quot;TC-IN-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.009433"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008679"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.009221"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.011789">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_tra_gop with data set "TC-IN-005"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
--    0 =&gt; 34,
-+    0 =&gt; 33,
-     1 =&gt; 33,
--    2 =&gt; 33,
-+    2 =&gt; 34,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:237</failure>
-      </testcase>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-007&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.012872">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_tra_gop with data set "TC-IN-007"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
--    0 =&gt; 83334,
-+    0 =&gt; 83333,
-     1 =&gt; 83334,
-     2 =&gt; 83334,
-     3 =&gt; 83334,
-@@ @@
-     8 =&gt; 83334,
-     9 =&gt; 83334,
-     10 =&gt; 83334,
--    11 =&gt; 83333,
-+    11 =&gt; 83334,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:237</failure>
-      </testcase>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007394"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006925"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-012&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.005178"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-013&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007676"/>
-      <testcase name="test_tra_gop with data set &quot;TC-IN-015&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.006894"/>
+    <testsuite name="Tests\Regression\Bai1Test::test_tra_gop" tests="10" assertions="10" errors="0" failures="0" skipped="0" time="0.029343">
+      <testcase name="test_tra_gop with data set &quot;TC-IN-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003386"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004656"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003383"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002959"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-007&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.001918"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002705"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002304"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-012&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003109"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-013&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002323"/>
+      <testcase name="test_tra_gop with data set &quot;TC-IN-015&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="235" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002599"/>
     </testsuite>
-    <testsuite name="Tests\Regression\Bai1Test::test_dang_ky" tests="6" assertions="6" errors="0" failures="3" skipped="0" time="0.062507">
-      <testcase name="test_dang_ky with data set &quot;TC-EL-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.012483"/>
-      <testcase name="test_dang_ky with data set &quot;TC-EL-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.009660">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_dang_ky with data set "TC-EL-002"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
--    'allowed' =&gt; true,
--    'code' =&gt; null,
-+    'allowed' =&gt; false,
-+    'code' =&gt; 'REG_CREDIT_LIMIT',
-     'total_credits' =&gt; 30,
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:271</failure>
-      </testcase>
-      <testcase name="test_dang_ky with data set &quot;TC-EL-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008309"/>
-      <testcase name="test_dang_ky with data set &quot;TC-EL-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007417"/>
-      <testcase name="test_dang_ky with data set &quot;TC-EL-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.012639">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_dang_ky with data set "TC-EL-008"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
-     'allowed' =&gt; false,
--    'code' =&gt; 'REG_CREDIT_LIMIT',
-+    'code' =&gt; 'REG_SCHEDULE_CONFLICT',
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:271</failure>
-      </testcase>
-      <testcase name="test_dang_ky with data set &quot;TC-EL-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.012001">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_dang_ky with data set "TC-EL-010"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
-     'allowed' =&gt; false,
--    'code' =&gt; 'REG_CREDIT_INPUT',
-+    'code' =&gt; 'REG_SCHEDULE_CONFLICT',
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:271</failure>
-      </testcase>
+    <testsuite name="Tests\Regression\Bai1Test::test_dang_ky" tests="6" assertions="6" errors="0" failures="0" skipped="0" time="0.025653">
+      <testcase name="test_dang_ky with data set &quot;TC-EL-001&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.010381"/>
+      <testcase name="test_dang_ky with data set &quot;TC-EL-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002425"/>
+      <testcase name="test_dang_ky with data set &quot;TC-EL-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003214"/>
+      <testcase name="test_dang_ky with data set &quot;TC-EL-005&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002922"/>
+      <testcase name="test_dang_ky with data set &quot;TC-EL-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003392"/>
+      <testcase name="test_dang_ky with data set &quot;TC-EL-010&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="269" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.003319"/>
     </testsuite>
-    <testsuite name="Tests\Regression\Bai1Test::test_bao_gia" tests="5" assertions="5" errors="0" failures="2" skipped="0" time="0.045899">
-      <testcase name="test_bao_gia with data set &quot;TC-QU-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.008207"/>
-      <testcase name="test_bao_gia with data set &quot;TC-QU-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.010675">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_bao_gia with data set "TC-QU-003"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
-     'creditBalance' =&gt; 100000,
-     'total' =&gt; 1250000,
-     'installments' =&gt; Array &amp;1 [
--        0 =&gt; 178572,
--        1 =&gt; 178572,
--        2 =&gt; 178572,
-+        0 =&gt; 178571,
-+        1 =&gt; 178571,
-+        2 =&gt; 178571,
-         3 =&gt; 178571,
--        4 =&gt; 178571,
--        5 =&gt; 178571,
--        6 =&gt; 178571,
-+        4 =&gt; 178572,
-+        5 =&gt; 178572,
-+        6 =&gt; 178572,
-     ],
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:296</failure>
-      </testcase>
-      <testcase name="test_bao_gia with data set &quot;TC-QU-004&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007417"/>
-      <testcase name="test_bao_gia with data set &quot;TC-QU-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007834"/>
-      <testcase name="test_bao_gia with data set &quot;TC-QU-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.011767">
-        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Regression\Bai1Test::test_bao_gia with data set "TC-QU-009"&#13;
-Failed asserting that two arrays are identical.
---- Expected
-+++ Actual
-@@ @@
- Array &amp;0 [
-     'base' =&gt; 13500000,
-     'creditBalance' =&gt; 1,
--    'total' =&gt; 13499999,
-+    'total' =&gt; 13500000,
-     'installments' =&gt; Array &amp;1 [
-         0 =&gt; 1125000,
-         1 =&gt; 1125000,
-@@ @@
-         8 =&gt; 1125000,
-         9 =&gt; 1125000,
-         10 =&gt; 1125000,
--        11 =&gt; 1124999,
-+        11 =&gt; 1125000,
-     ],
- ]
-&#13;
-C:\kpkt-git\tests\Regression\Bai1Test.php:93
-C:\kpkt-git\tests\Regression\Bai1Test.php:296</failure>
-      </testcase>
+    <testsuite name="Tests\Regression\Bai1Test::test_bao_gia" tests="5" assertions="5" errors="0" failures="0" skipped="0" time="0.023541">
+      <testcase name="test_bao_gia with data set &quot;TC-QU-002&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004505"/>
+      <testcase name="test_bao_gia with data set &quot;TC-QU-003&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.004146"/>
+      <testcase name="test_bao_gia with data set &quot;TC-QU-004&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.002546"/>
+      <testcase name="test_bao_gia with data set &quot;TC-QU-008&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.007072"/>
+      <testcase name="test_bao_gia with data set &quot;TC-QU-009&quot;" file="C:\kpkt-git\tests\Regression\Bai1Test.php" line="293" class="Tests\Regression\Bai1Test" classname="Tests.Regression.Bai1Test" assertions="1" time="0.005272"/>
     </testsuite>
   </testsuite>
 </testsuites>
