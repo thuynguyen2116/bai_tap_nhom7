@@ -1,0 +1,21 @@
+Test case: TC-TU-003
+Status: PASS
+Run at: 2027-01-02T02:42:03+00:00
+Runner: PHPUnit (PHP 8.3.28)
+Source: tests/Regression/Bai1Test.php
+
+Expected:
+{
+    "base": 450000,
+    "creditBalance": 0,
+    "total": 450000
+}
+
+Actual:
+{
+    "base": 450000,
+    "creditBalance": 0,
+    "total": 450000
+}
+
+Run-level evidence: evidence/bai1/junit.xml; evidence/bai1/phpunit_log.txt; evidence/bai1/ket_qua_bai1.csv

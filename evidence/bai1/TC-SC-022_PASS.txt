@@ -1,0 +1,13 @@
+Test case: TC-SC-022
+Status: PASS
+Run at: 2027-01-02T02:42:03+00:00
+Runner: PHPUnit (PHP 8.3.28)
+Source: tests/Regression/Bai1Test.php
+
+Expected:
+"InvalidArgumentException"
+
+Actual:
+"InvalidArgumentException"
+
+Run-level evidence: evidence/bai1/junit.xml; evidence/bai1/phpunit_log.txt; evidence/bai1/ket_qua_bai1.csv
