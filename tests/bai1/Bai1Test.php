@@ -72,7 +72,7 @@ class Bai1Test extends TestCase
             'Status: ' . $status,
             'Run at: ' . date(DATE_ATOM),
             'Runner: PHPUnit (PHP ' . PHP_VERSION . ')',
-            'Source: tests/Regression/Bai1Test.php',
+            'Source: tests/bai1/Bai1Test.php',
             '',
             'Expected:',
             $expectedJson,

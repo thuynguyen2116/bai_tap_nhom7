@@ -37,7 +37,16 @@ jobs:
 
       - name: Verify student unit tests are present
         run: |
-          test -n "$(find tests/Regression -maxdepth 1 -name '*Test.php' -print -quit)"
+          test -n "$(find tests/bai1 -maxdepth 1 -name '*Test.php' -print -quit)"
 
       - name: Run student regression tests
-        run: php artisan test tests/Regression
+        shell: bash
+        run: |
+          set +e
+          php artisan test tests/Regression
+          regression_status=$?
+          php artisan test tests/bai1
+          bai1_status=$?
+          if [ "$regression_status" -ne 0 ] || [ "$bai1_status" -ne 0 ]; then
+            exit 1
+          fi
